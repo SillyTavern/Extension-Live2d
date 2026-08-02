@@ -38,6 +38,7 @@ export {
     onEnabledClick,
     onFollowCursorClick,
     onAutoSendInteractionClick,
+    onResolutionScaleChange,
     onForceAnimationClick,
     onShowFramesClick,
     onForceLoopClick,
@@ -83,6 +84,12 @@ async function onFollowCursorClick() {
 async function onAutoSendInteractionClick() {
     extension_settings.live2d.autoSendInteraction = $('#live2d_auto_send_interaction_checkbox').is(':checked');
     saveSettingsDebounced();
+}
+
+async function onResolutionScaleChange() {
+    extension_settings.live2d.resolutionScale = Number($('#live2d_resolution_scale').val());
+    saveSettingsDebounced();
+    await loadLive2d();
 }
 
 async function onForceAnimationClick() {

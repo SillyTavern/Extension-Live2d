@@ -255,7 +255,8 @@ async function loadLive2d(visible = true) {
     $('body').append(canvas);
 
     app = new PIXI.Application({
-        resolution: 2 * window.devicePixelRatio,
+        resolution: (extension_settings.live2d.resolutionScale ?? 1) * window.devicePixelRatio,
+        autoDensity: true,
         view: document.getElementById(CANVAS_ID),
         autoStart: true,
         resizeTo: window,
