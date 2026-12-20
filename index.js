@@ -112,7 +112,7 @@ const defaultSettings = {
     enabled: false,
     followCursor: false,
     autoSendInteraction: false,
-    resolutionScale: 1,
+    resolutionScale: 2,
 
     // Debug
     force_animation: false,
@@ -137,7 +137,7 @@ function loadSettings() {
     $('#live2d_enabled_checkbox').prop('checked', extension_settings.live2d.enabled);
     $('#live2d_follow_cursor_checkbox').prop('checked', extension_settings.live2d.followCursor);
     $('#live2d_auto_send_interaction_checkbox').prop('checked', extension_settings.live2d.autoSendInteraction);
-    $('#live2d_resolution_scale').val(extension_settings.live2d.resolutionScale ?? 1);
+    $('#live2d_resolution_scale').val(extension_settings.live2d.resolutionScale ?? 2);
 
     $('#live2d_force_animation_checkbox').prop('checked', extension_settings.live2d.force_animation);
     $('#live2d_force_loop_checkbox').prop('checked', extension_settings.live2d.force_loop);
