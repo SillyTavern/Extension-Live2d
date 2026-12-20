@@ -64,6 +64,7 @@ import {
     onEnabledClick,
     onFollowCursorClick,
     onAutoSendInteractionClick,
+    onResolutionScaleChange,
     onShowFramesClick,
     onForceAnimationClick,
     onForceLoopClick,
@@ -111,6 +112,7 @@ const defaultSettings = {
     enabled: false,
     followCursor: false,
     autoSendInteraction: false,
+    resolutionScale: 2,
 
     // Debug
     force_animation: false,
@@ -135,6 +137,7 @@ function loadSettings() {
     $('#live2d_enabled_checkbox').prop('checked', extension_settings.live2d.enabled);
     $('#live2d_follow_cursor_checkbox').prop('checked', extension_settings.live2d.followCursor);
     $('#live2d_auto_send_interaction_checkbox').prop('checked', extension_settings.live2d.autoSendInteraction);
+    $('#live2d_resolution_scale').val(extension_settings.live2d.resolutionScale ?? 2);
 
     $('#live2d_force_animation_checkbox').prop('checked', extension_settings.live2d.force_animation);
     $('#live2d_force_loop_checkbox').prop('checked', extension_settings.live2d.force_loop);
@@ -207,6 +210,7 @@ jQuery(async () => {
     $('#live2d_enabled_checkbox').on('click', onEnabledClick);
     $('#live2d_follow_cursor_checkbox').on('click', onFollowCursorClick);
     $('#live2d_auto_send_interaction_checkbox').on('click', onAutoSendInteractionClick);
+    $('#live2d_resolution_scale').on('change', onResolutionScaleChange);
     $('#live2d_force_animation_checkbox').on('click', onForceAnimationClick);
     $('#live2d_force_loop_checkbox').on('click', onForceLoopClick);
     $('#live2d_show_frames_checkbox').on('click', onShowFramesClick);

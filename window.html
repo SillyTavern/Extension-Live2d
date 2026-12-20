@@ -22,6 +22,23 @@
                         <input type="checkbox" id="live2d_auto_send_interaction_checkbox" name="live2d_auto_send_interaction_checkbox">
                         <small>Auto-send interaction</small>
                     </label>
+                    <div class="live2d-parameter">
+                        <div class="live2d-parameter-title">
+                            <label for="live2d_resolution_scale">
+                                Resolution scale
+                            </label>
+                        </div>
+                        <div>
+                            <select id="live2d_resolution_scale">
+                                <option value="1">1x</option>
+                                <option value="2">2x</option>
+                                <option value="4">4x</option>
+                            </select>
+                            <small>
+                                Higher values reduce blur on HiDPI screens. May cause distortion with Firefox Resist Fingerprinting enabled.
+                            </small>
+                        </div>
+                    </div>
                     <div>
                         <h4>Debug Settings</h4>
                     </div>
